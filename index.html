@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pokémon World</title>
+
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+
+  <body>
+    <!-- Encabezado -->
+    <header id="arriba">
+      <div class="logo">
+        <img src="img/logo.png" alt="Logo Pokemon" />
+        <h1>Pokémon World</h1>
+      </div>
+
+      <button
+        id="boton-menu"
+        aria-label="Abrir o cerrar menú"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="menu">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#pokedex">Pokédex</a></li>
+          <li><a href="#tipos">Tipos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seccion de inicio -->
+      <section id="inicio">
+        <div class="presentacion">
+          <h2>¡Comienza tu aventura Pokémon!</h2>
+
+          <p>
+            Bienvenidos a Pokémon World, un espacio para todos los fanáticos de
+            Pokémon. Acá podrás conocer diferentes Pokémon, sus tipos y
+            características.
+          </p>
+
+          <a href="#pokedex" class="boton"> Explorar Pokédex </a>
+        </div>
+
+        <img src="img/portada.jpg" alt="Mundo Pokemon" />
+      </section>
+
+      <!-- Seccion de la API -->
+
+      <!-- Seccion de la API -->
+      <section id="pokedex">
+        <h2>Pokédex</h2>
+
+        <p>Buscá tu Pokémon favorito por nombre o número.</p>
+
+        <div class="buscador">
+          <input
+            type="text"
+            id="buscar-pokemon"
+            placeholder="Ejemplo: Pikachu o 25"
+            aria-label="Buscar Pokemon"
+          />
+
+          <button id="boton-buscar">Buscar</button>
+
+          <button id="boton-limpiar">Limpiar</button>
+        </div>
+
+        <!-- Filtro por tipo -->
+
+        <div class="filtro">
+          <label for="filtro-tipo">Filtrar por tipo:</label>
+
+          <select id="filtro-tipo">
+            <option value="todos">Todos los tipos</option>
+            <option value="normal">Normal</option>
+            <option value="fire">Fuego</option>
+            <option value="water">Agua</option>
+            <option value="grass">Planta</option>
+            <option value="electric">Eléctrico</option>
+            <option value="ice">Hielo</option>
+            <option value="fighting">Lucha</option>
+            <option value="poison">Veneno</option>
+            <option value="ground">Tierra</option>
+            <option value="flying">Volador</option>
+            <option value="psychic">Psíquico</option>
+            <option value="bug">Bicho</option>
+            <option value="rock">Roca</option>
+            <option value="ghost">Fantasma</option>
+            <option value="dragon">Dragón</option>
+            <option value="dark">Siniestro</option>
+            <option value="steel">Acero</option>
+            <option value="fairy">Hada</option>
+          </select>
+        </div>
+
+        <!-- Mensajes de carga o error -->
+
+        <p id="mensaje-api" aria-live="polite"></p>
+
+        <!-- Tarjetas Pokemon -->
+
+        <div id="lista-pokemon"></div>
+
+        <button id="cargar-mas">Cargar más Pokémon</button>
+      </section>
+
+      <!-- Seccion de tipos -->
+
+      <!-- Seccion de tipos -->
+
+      <section id="tipos">
+        <h2>Tipos de Pokémon</h2>
+
+        <p>
+          Los Pokémon tienen diferentes tipos que determinan sus
+          características, fortalezas y debilidades.
+        </p>
+
+        <p>Seleccioná un tipo para conocer sus Pokémon.</p>
+
+        <div class="lista-tipos">
+          <button class="tipo fuego" data-tipo="fire">
+            <h3>🔥 Fuego</h3>
+
+            <p>Charmander, Vulpix y Growlithe.</p>
+          </button>
+
+          <button class="tipo agua" data-tipo="water">
+            <h3>💧 Agua</h3>
+
+            <p>Squirtle, Psyduck y Magikarp.</p>
+          </button>
+
+          <button class="tipo planta" data-tipo="grass">
+            <h3>🌿 Planta</h3>
+
+            <p>Bulbasaur, Oddish y Bellsprout.</p>
+          </button>
+
+          <button class="tipo electrico" data-tipo="electric">
+            <h3>⚡ Eléctrico</h3>
+
+            <p>Pikachu, Raichu y Electabuzz.</p>
+          </button>
+
+          <button class="tipo fantasma" data-tipo="ghost">
+            <h3>👻 Fantasma</h3>
+
+            <p>Gastly, Haunter y Gengar.</p>
+          </button>
+
+          <button class="tipo psiquico" data-tipo="psychic">
+            <h3>🔮 Psíquico</h3>
+
+            <p>Abra, Kadabra y Mewtwo.</p>
+          </button>
+        </div>
+      </section>
+
+      <!-- Seccion de contacto -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+
+        <p>
+          Contanos cuál es tu Pokémon favorito o dejá tu sugerencia para la
+          página.
+        </p>
+
+        <form id="formulario" novalidate>
+          <label for="nombre">Nombre:</label>
+
+          <input type="text" id="nombre" placeholder="Ingrese su nombre" />
+
+          <label for="correo">Correo electrónico:</label>
+
+          <input type="email" id="correo" placeholder="Ingrese su correo" />
+
+          <label for="favorito">Pokémon favorito:</label>
+
+          <input type="text" id="favorito" placeholder="Ejemplo: Charizard" />
+
+          <label for="mensaje">Mensaje:</label>
+
+          <textarea
+            id="mensaje"
+            rows="5"
+            placeholder="Escriba su mensaje"
+          ></textarea>
+
+          <button type="submit">Enviar mensaje</button>
+
+          <p id="mensaje-formulario" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer>
+      <h3>Pokémon World</h3>
+
+      <p>Autor: Fernando Ruben Bareiro Ruiz</p>
+
+      <p>Contacto: bareiroruizfernando@gmail.com</p>
+
+      <div class="enlaces-footer">
+        <a href="#inicio">Inicio</a>
+        <a href="#pokedex">Pokédex</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <p>© <span id="anio"></span> Pokémon World</p>
+
+      <p>Trabajo Práctico Integrador - JavaScript</p>
+
+      <p>Sitio educativo realizado por un fan de Pokémon.</p>
+
+      <button id="volver-arriba">↑ Volver arriba</button>
+    </footer>
+
+    <!-- Archivo JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
