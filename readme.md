@@ -100,7 +100,7 @@ envíos reales de correos electrónicos.
 
 ## Página publicada
 
-https://pokemon-world.github.io/pokemon-world/
+https://chuckychanctes.github.io/pokemon-world/
 
 ## Autor
 
